@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2100832512427909120"
+      ],
+      "media_source_tweet_id": [
+        "2100832518723522725"
+      ]
+    },
+    "author_id": "1810570297437020160",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Yokohama",
+          "id": "1009174794506399744",
+          "name": "Yokohama"
+        }
+      }
+    ],
+    "conversation_id": "2105565870563238362",
+    "created_at": "2026-10-01T07:49:57.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T08:49:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105565870563238362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1768212504667451392",
+          "start": 3,
+          "username": "meibanfa24"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NfZE6EmnpZ",
+          "end": 63,
+          "expanded_url": "https://x.com/meibanfa24/status/2100832518723522725/photo/1",
+          "media_key": "3_2100832512427909120",
+          "start": 40,
+          "url": "https://t.co/NfZE6EmnpZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105565870563238362",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2100832512427909120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 715
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100832518723522725",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @meibanfa24: 横浜中華街ではこれらのポスターは横に並びます。 https://t.co/NfZE6EmnpZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 761,
+        "media_key": "3_2100832512427909120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSeoChPbYAAqiTC.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100832512427909120"
+          ],
+          "media_source_tweet_id": [
+            "2100832518723522725"
+          ]
+        },
+        "author_id": "1810570297437020160",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Yokohama",
+              "id": "1009174794506399744",
+              "name": "Yokohama"
+            }
+          }
+        ],
+        "conversation_id": "2105565870563238362",
+        "created_at": "2026-10-01T07:49:57.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T08:49:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105565870563238362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1768212504667451392",
+              "start": 3,
+              "username": "meibanfa24"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NfZE6EmnpZ",
+              "end": 63,
+              "expanded_url": "https://x.com/meibanfa24/status/2100832518723522725/photo/1",
+              "media_key": "3_2100832512427909120",
+              "start": 40,
+              "url": "https://t.co/NfZE6EmnpZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105565870563238362",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100832512427909120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 715
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100832518723522725",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @meibanfa24: 横浜中華街ではこれらのポスターは横に並びます。 https://t.co/NfZE6EmnpZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100832512427909120"
+          ]
+        },
+        "author_id": "1768212504667451392",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Yokohama",
+              "id": "1009174794506399744",
+              "name": "Yokohama"
+            }
+          }
+        ],
+        "conversation_id": "2100832518723522725",
+        "created_at": "2026-09-18T06:21:18.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T07:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100832518723522725"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NfZE6EmnpZ",
+              "end": 47,
+              "expanded_url": "https://x.com/meibanfa24/status/2100832518723522725/photo/1",
+              "media_key": "3_2100832512427909120",
+              "start": 24,
+              "url": "https://t.co/NfZE6EmnpZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100832518723522725",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100832512427909120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 536,
+          "impression_count": 287253,
+          "like_count": 4857,
+          "quote_count": 69,
+          "reply_count": 61,
+          "retweet_count": 715
+        },
+        "reply_settings": "everyone",
+        "text": "横浜中華街ではこれらのポスターは横に並びます。 https://t.co/NfZE6EmnpZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@IiRin_00917_QwQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 70,
+                "username": "IiRin_00917_QwQ"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2105565870563238362",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 227,
+          "like_count": 954,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 1472
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-14T09:48:26.000Z",
+        "description": "「それいけバンバンマン」です。アジア旅行が趣味で中国語と台湾語を勉強中です。台湾について調べたことを「台湾DEEPS」という冊子にまとめています。 ※つぶやきは台湾のみではありませんので予めご了承ください。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/taiwandeeps",
+                "end": 23,
+                "expanded_url": "https://note.com/taiwandeeps",
+                "start": 0,
+                "url": "https://t.co/9rmgzMn8BO"
+              }
+            ]
+          }
+        },
+        "id": "1768212504667451392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105540438317011024",
+        "name": "それいけ幫幫忙 / 台湾DEEPS編集中！",
+        "pinned_tweet_id": "2101877236114813305",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768212504667451392/1764037099",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1769362914975338496/LMhpL00C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1078,
+          "following_count": 327,
+          "like_count": 18144,
+          "listed_count": 15,
+          "media_count": 2093,
+          "tweet_count": 7414
+        },
+        "url": "https://t.co/9rmgzMn8BO",
+        "username": "meibanfa24",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104348606530785280",
+        "3_2104348622414598144",
+        "3_2104348636259942400"
+      ],
+      "media_source_tweet_id": [
+        "2104496343536275688",
+        "2104496343536275688",
+        "2104496343536275688"
+      ]
+    },
+    "author_id": "1810570297437020160",
+    "conversation_id": "2105349748010127439",
+    "created_at": "2026-09-30T17:31:10.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T18:31:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105349748010127439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "3097356912",
+          "start": 3,
+          "username": "hinekurebow"
+        }
+      ],
+      "urls": [
+        {
+          "description": "楽天で購入⇒メンズ Tバック ショーツ 編み上げリボン トリコット CREAL 男性下着 メール便発送【商品】花柄レース男性用Ｔバック購入ページ⇒メンズ Tバック ショーツ 編み上げリボン トリコット CREAL 男性下着 メール便発送",
+          "display_url": "hinekurebou.crap.jp/?p=48394",
+          "end": 59,
+          "expanded_url": "https://hinekurebou.crap.jp/?p=48394",
+          "images": [
+            {
+              "height": 759,
+              "url": "https://pbs.twimg.com/news_img/2104496402524950529/pvY7CmCk?format=jpg&name=orig",
+              "width": 745
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2104496402524950529/pvY7CmCk?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 36,
+          "status": 200,
+          "title": "「花柄レース男性用Ｔバック」発売中！",
+          "unwound_url": "https://hinekurebou.crap.jp/?p=48394",
+          "url": "https://t.co/Cp5oxjFCDK"
+        },
+        {
+          "display_url": "pic.x.com/Vx4Yuf80Xi",
+          "end": 83,
+          "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+          "media_key": "3_2104348606530785280",
+          "start": 60,
+          "url": "https://t.co/Vx4Yuf80Xi"
+        },
+        {
+          "display_url": "pic.x.com/Vx4Yuf80Xi",
+          "end": 83,
+          "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+          "media_key": "3_2104348622414598144",
+          "start": 60,
+          "url": "https://t.co/Vx4Yuf80Xi"
+        },
+        {
+          "display_url": "pic.x.com/Vx4Yuf80Xi",
+          "end": 83,
+          "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+          "media_key": "3_2104348636259942400",
+          "start": 60,
+          "url": "https://t.co/Vx4Yuf80Xi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105349748010127439",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2104348606530785280"
+      },
+      {
+        "media_key": "3_2104348622414598144"
+      },
+      {
+        "media_key": "3_2104348636259942400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1319
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104496343536275688",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hinekurebow: 「花柄レース男性用Ｔバック」発売中！ https://t.co/Cp5oxjFCDK https://t.co/Vx4Yuf80Xi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1203,
+        "media_key": "3_2104348606530785280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTQl6IfbEAAh9hq.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2104348622414598144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTQl7Dqa0AAvMQy.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2104348636259942400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTQl73PaAAA1q7-.jpg",
+        "width": 1196
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104348606530785280",
+            "3_2104348622414598144",
+            "3_2104348636259942400"
+          ],
+          "media_source_tweet_id": [
+            "2104496343536275688",
+            "2104496343536275688",
+            "2104496343536275688"
+          ]
+        },
+        "author_id": "1810570297437020160",
+        "conversation_id": "2105349748010127439",
+        "created_at": "2026-09-30T17:31:10.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T18:31:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105349748010127439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "3097356912",
+              "start": 3,
+              "username": "hinekurebow"
+            }
+          ],
+          "urls": [
+            {
+              "description": "楽天で購入⇒メンズ Tバック ショーツ 編み上げリボン トリコット CREAL 男性下着 メール便発送【商品】花柄レース男性用Ｔバック購入ページ⇒メンズ Tバック ショーツ 編み上げリボン トリコット CREAL 男性下着 メール便発送",
+              "display_url": "hinekurebou.crap.jp/?p=48394",
+              "end": 59,
+              "expanded_url": "https://hinekurebou.crap.jp/?p=48394",
+              "images": [
+                {
+                  "height": 759,
+                  "url": "https://pbs.twimg.com/news_img/2104496402524950529/pvY7CmCk?format=jpg&name=orig",
+                  "width": 745
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2104496402524950529/pvY7CmCk?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 36,
+              "status": 200,
+              "title": "「花柄レース男性用Ｔバック」発売中！",
+              "unwound_url": "https://hinekurebou.crap.jp/?p=48394",
+              "url": "https://t.co/Cp5oxjFCDK"
+            },
+            {
+              "display_url": "pic.x.com/Vx4Yuf80Xi",
+              "end": 83,
+              "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+              "media_key": "3_2104348606530785280",
+              "start": 60,
+              "url": "https://t.co/Vx4Yuf80Xi"
+            },
+            {
+              "display_url": "pic.x.com/Vx4Yuf80Xi",
+              "end": 83,
+              "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+              "media_key": "3_2104348622414598144",
+              "start": 60,
+              "url": "https://t.co/Vx4Yuf80Xi"
+            },
+            {
+              "display_url": "pic.x.com/Vx4Yuf80Xi",
+              "end": 83,
+              "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+              "media_key": "3_2104348636259942400",
+              "start": 60,
+              "url": "https://t.co/Vx4Yuf80Xi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105349748010127439",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104348606530785280"
+          },
+          {
+            "media_key": "3_2104348622414598144"
+          },
+          {
+            "media_key": "3_2104348636259942400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1319
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104496343536275688",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hinekurebow: 「花柄レース男性用Ｔバック」発売中！ https://t.co/Cp5oxjFCDK https://t.co/Vx4Yuf80Xi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104348606530785280",
+            "3_2104348622414598144",
+            "3_2104348636259942400"
+          ]
+        },
+        "author_id": "3097356912",
+        "conversation_id": "2104496343536275688",
+        "created_at": "2026-09-28T09:00:02.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T10:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104496343536275688"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "楽天で購入⇒メンズ Tバック ショーツ 編み上げリボン トリコット CREAL 男性下着 メール便発送【商品】花柄レース男性用Ｔバック購入ページ⇒メンズ Tバック ショーツ 編み上げリボン トリコット CREAL 男性下着 メール便発送",
+              "display_url": "hinekurebou.crap.jp/?p=48394",
+              "end": 42,
+              "expanded_url": "https://hinekurebou.crap.jp/?p=48394",
+              "images": [
+                {
+                  "height": 759,
+                  "url": "https://pbs.twimg.com/news_img/2104496402524950529/pvY7CmCk?format=jpg&name=orig",
+                  "width": 745
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2104496402524950529/pvY7CmCk?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 19,
+              "status": 200,
+              "title": "「花柄レース男性用Ｔバック」発売中！",
+              "unwound_url": "https://hinekurebou.crap.jp/?p=48394",
+              "url": "https://t.co/Cp5oxjFCDK"
+            },
+            {
+              "display_url": "pic.x.com/Vx4Yuf80Xi",
+              "end": 66,
+              "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+              "media_key": "3_2104348606530785280",
+              "start": 43,
+              "url": "https://t.co/Vx4Yuf80Xi"
+            },
+            {
+              "display_url": "pic.x.com/Vx4Yuf80Xi",
+              "end": 66,
+              "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+              "media_key": "3_2104348622414598144",
+              "start": 43,
+              "url": "https://t.co/Vx4Yuf80Xi"
+            },
+            {
+              "display_url": "pic.x.com/Vx4Yuf80Xi",
+              "end": 66,
+              "expanded_url": "https://x.com/hinekurebow/status/2104496343536275688/photo/1",
+              "media_key": "3_2104348636259942400",
+              "start": 43,
+              "url": "https://t.co/Vx4Yuf80Xi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104496343536275688",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104348606530785280"
+          },
+          {
+            "media_key": "3_2104348622414598144"
+          },
+          {
+            "media_key": "3_2104348636259942400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3270,
+          "impression_count": 756998,
+          "like_count": 9564,
+          "quote_count": 1270,
+          "reply_count": 54,
+          "retweet_count": 1319
+        },
+        "reply_settings": "everyone",
+        "text": "「花柄レース男性用Ｔバック」発売中！ https://t.co/Cp5oxjFCDK https://t.co/Vx4Yuf80Xi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@IiRin_00917_QwQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 70,
+                "username": "IiRin_00917_QwQ"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2105349748010127439",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 227,
+          "like_count": 945,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1461
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-03-19T07:39:16.000Z",
+        "description": "ステキな商品を紹介「フレミングの反り返る親指」/Amazon.co.jpアソシエイト/hinekurebou.crap.jp",
+        "id": "3097356912",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2105268672910836213",
+        "name": "ひねくれ坊",
+        "pinned_tweet_id": "1987676578441261079",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/871847477078405120/fqeUC6mm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 139588,
+          "following_count": 0,
+          "like_count": 1,
+          "listed_count": 1245,
+          "media_count": 13969,
+          "tweet_count": 13970
+        },
+        "url": "",
+        "username": "hinekurebow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2103164905348366476",
+    "created_at": "2026-09-24T16:49:23.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-24T17:49:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2103164905348366476"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Fuugetsu_808/s…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/Fuugetsu_808/status/2103078343755305442",
+          "start": 14,
+          "url": "https://t.co/AMKnLXnzsI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103164905348366476",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103078343755305442",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "军队的老毛左会和你爆了（） https://t.co/AMKnLXnzsI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1001,
+        "media_key": "3_2103078332397228032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS-imclbkAAMeQX.jpg",
+        "width": 1571
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2103164905348366476",
+        "created_at": "2026-09-24T16:49:23.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T17:49:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103164905348366476"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Fuugetsu_808/s…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/Fuugetsu_808/status/2103078343755305442",
+              "start": 14,
+              "url": "https://t.co/AMKnLXnzsI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103164905348366476",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103078343755305442",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "军队的老毛左会和你爆了（） https://t.co/AMKnLXnzsI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103078332397228032"
+          ]
+        },
+        "author_id": "1593799138893873152",
+        "conversation_id": "2103078343755305442",
+        "created_at": "2026-09-24T11:05:25.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T12:05:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103078343755305442"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Sf6kajM0of",
+              "end": 55,
+              "expanded_url": "https://x.com/Fuugetsu_808/status/2103078343755305442/photo/1",
+              "media_key": "3_2103078332397228032",
+              "start": 32,
+              "url": "https://t.co/Sf6kajM0of"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103078343755305442",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103078332397228032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 46161,
+          "like_count": 204,
+          "quote_count": 3,
+          "reply_count": 50,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "如果邓小平跟赫鲁晓夫全盘否定斯大林一样全盘否定毛泽东会怎么样🤔 https://t.co/Sf6kajM0of"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@IiRin_00917_QwQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 70,
+                "username": "IiRin_00917_QwQ"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2103164905348366476",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 310,
+          "following_count": 222,
+          "like_count": 940,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1453
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-19T02:52:11.000Z",
+        "description": "川なに水上を尋ねけむ物思ふ時の我が身なりけり",
+        "id": "1593799138893873152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103141419611537661",
+        "name": "ふうげつを友とする",
+        "pinned_tweet_id": "2044090017514168709",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1593799138893873152/1786224982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044101857984032769/fHN5NJn1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6311,
+          "following_count": 1929,
+          "like_count": 95130,
+          "listed_count": 13,
+          "media_count": 2007,
+          "tweet_count": 14337
+        },
+        "url": "",
+        "username": "Fuugetsu_808",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

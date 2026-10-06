@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2105995402243891539",
+    "created_at": "2026-10-02T14:29:17.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T15:29:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106028752031678721"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1757320080604741633",
+          "start": 0,
+          "username": "Hiyallcestmoi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106028752031678721",
+    "in_reply_to_user_id": "1757320080604741633",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105995402243891539",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hiyallcestmoi 校园祭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2105995402243891539",
+        "created_at": "2026-10-02T14:29:17.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T15:29:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106028752031678721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1757320080604741633",
+              "start": 0,
+              "username": "Hiyallcestmoi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106028752031678721",
+        "in_reply_to_user_id": "1757320080604741633",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105995402243891539",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hiyallcestmoi 校园祭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757320080604741633",
+        "conversation_id": "2105995402243891539",
+        "created_at": "2026-10-02T12:16:46.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T13:16:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105995402243891539"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/PBDXLB/status/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/PBDXLB/status/2105909920973598824",
+              "start": 5,
+              "url": "https://t.co/qXxSWrx5tN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105995402243891539",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 95,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105909920973598824",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "真是牛逼 https://t.co/qXxSWrx5tN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2106028752031678721",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 231,
+          "like_count": 967,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 1483
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-13T08:25:47.000Z",
+        "description": "👽AS小孩 | 🌈彩虹友好 |🍹生活艺术 | 🤮赤石分享 |♀低脂蝈釹 | 🍼幼稚巨婴 |❔持续虚无 | 🥃荣誉健全 | 👻随地抛尸 | 🪷人淡如莲 | enby 酷儿 pansexual | 给我发送匿名消息：https://t.co/mazPCu6XHb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hiyallcestmoi",
+                "end": 129,
+                "expanded_url": "https://ngl.link/hiyallcestmoi",
+                "start": 106,
+                "url": "https://t.co/mazPCu6XHb"
+              }
+            ]
+          }
+        },
+        "id": "1757320080604741633",
+        "is_identity_verified": false,
+        "location": "\nℕ𝕠𝕥𝕙𝕚𝕟𝕘𝕧𝕚𝕝𝕝𝕖",
+        "most_recent_tweet_id": "2105995402243891539",
+        "name": "阿溪Kay(重生之在BeverlyHill RodeoDrive飙Pink Convertible）",
+        "pinned_tweet_id": "2021167129974739317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757320080604741633/1735203469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984426303538544644/6ht9CNJU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 445,
+          "like_count": 3486,
+          "listed_count": 3,
+          "media_count": 591,
+          "tweet_count": 4123
+        },
+        "url": "",
+        "username": "Hiyallcestmoi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105543729243451392"
+      ],
+      "media_source_tweet_id": [
+        "2105543736801563016"
+      ]
+    },
+    "author_id": "1810570297437020160",
+    "conversation_id": "2105564732430434341",
+    "created_at": "2026-10-01T07:45:26.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T08:45:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105564732430434341"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1328314769569288193",
+          "start": 3,
+          "username": "easytechparadox"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BGE2UOWni9",
+          "end": 62,
+          "expanded_url": "https://x.com/easytechparadox/status/2105543736801563016/photo/1",
+          "media_key": "3_2105543729243451392",
+          "start": 39,
+          "url": "https://t.co/BGE2UOWni9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105564732430434341",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105543729243451392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105543736801563016",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @easytechparadox: 🇹🇼思　想　表　現　の　自　由🇨🇳 https://t.co/BGE2UOWni9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2105543729243451392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HThk3bibcAA4BJS.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105543729243451392"
+          ],
+          "media_source_tweet_id": [
+            "2105543736801563016"
+          ]
+        },
+        "author_id": "1810570297437020160",
+        "conversation_id": "2105564732430434341",
+        "created_at": "2026-10-01T07:45:26.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T08:45:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105564732430434341"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1328314769569288193",
+              "start": 3,
+              "username": "easytechparadox"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BGE2UOWni9",
+              "end": 62,
+              "expanded_url": "https://x.com/easytechparadox/status/2105543736801563016/photo/1",
+              "media_key": "3_2105543729243451392",
+              "start": 39,
+              "url": "https://t.co/BGE2UOWni9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105564732430434341",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105543729243451392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105543736801563016",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @easytechparadox: 🇹🇼思　想　表　現　の　自　由🇨🇳 https://t.co/BGE2UOWni9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105543729243451392"
+          ]
+        },
+        "author_id": "1328314769569288193",
+        "conversation_id": "2105543736801563016",
+        "created_at": "2026-10-01T06:22:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T07:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105543736801563016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BGE2UOWni9",
+              "end": 41,
+              "expanded_url": "https://x.com/easytechparadox/status/2105543736801563016/photo/1",
+              "media_key": "3_2105543729243451392",
+              "start": 18,
+              "url": "https://t.co/BGE2UOWni9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105543736801563016",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105543729243451392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1029,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "🇹🇼思　想　表　現　の　自　由🇨🇳 https://t.co/BGE2UOWni9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@IiRin_00917_QwQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 70,
+                "username": "IiRin_00917_QwQ"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2105564732430434341",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 227,
+          "like_count": 952,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 1470
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-16T12:31:45.000Z",
+        "description": "RP・いいね は 賛意・同意 の意味とは限りません。",
+        "id": "1328314769569288193",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2105563341695615156",
+        "name": "Ahondourous",
+        "pinned_tweet_id": "2084767751625929016",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1328314769569288193/1759496213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909373249945059329/8zezlR-G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 692,
+          "following_count": 661,
+          "like_count": 77963,
+          "listed_count": 3,
+          "media_count": 7206,
+          "tweet_count": 53715
+        },
+        "url": "",
+        "username": "easytechparadox",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
