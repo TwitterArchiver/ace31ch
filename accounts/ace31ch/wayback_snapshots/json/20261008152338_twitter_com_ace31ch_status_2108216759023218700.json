@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107483760040235008"
+      ],
+      "media_source_tweet_id": [
+        "2107610100990931345"
+      ]
+    },
+    "author_id": "1810570297437020160",
+    "conversation_id": "2108216759023218700",
+    "created_at": "2026-10-08T15:23:38.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:23:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108216759023218700"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1465701247021838341",
+          "start": 3,
+          "username": "show5560"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PyEqMx2BBq",
+          "end": 53,
+          "expanded_url": "https://x.com/show5560/status/2107610100990931345/photo/1",
+          "media_key": "3_2107483760040235008",
+          "start": 30,
+          "url": "https://t.co/PyEqMx2BBq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108216759023218700",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107483760040235008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2230
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107610100990931345",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @show5560: 兄弟的钱可以买下整个美国了（） https://t.co/PyEqMx2BBq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1353,
+        "media_key": "3_2107483760040235008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9JUFcaUAA-hF-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107483760040235008"
+          ],
+          "media_source_tweet_id": [
+            "2107610100990931345"
+          ]
+        },
+        "author_id": "1810570297437020160",
+        "conversation_id": "2108216759023218700",
+        "created_at": "2026-10-08T15:23:38.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:23:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108216759023218700"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1465701247021838341",
+              "start": 3,
+              "username": "show5560"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PyEqMx2BBq",
+              "end": 53,
+              "expanded_url": "https://x.com/show5560/status/2107610100990931345/photo/1",
+              "media_key": "3_2107483760040235008",
+              "start": 30,
+              "url": "https://t.co/PyEqMx2BBq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108216759023218700",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107483760040235008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2230
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107610100990931345",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @show5560: 兄弟的钱可以买下整个美国了（） https://t.co/PyEqMx2BBq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107483760040235008"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2107610100990931345",
+        "created_at": "2026-10-06T23:13:00.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T00:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107610100990931345"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PyEqMx2BBq",
+              "end": 39,
+              "expanded_url": "https://x.com/show5560/status/2107610100990931345/photo/1",
+              "media_key": "3_2107483760040235008",
+              "start": 16,
+              "url": "https://t.co/PyEqMx2BBq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107610100990931345",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107483760040235008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1289,
+          "impression_count": 514303,
+          "like_count": 37426,
+          "quote_count": 31,
+          "reply_count": 409,
+          "retweet_count": 2230
+        },
+        "reply_settings": "everyone",
+        "text": "兄弟的钱可以买下整个美国了（） https://t.co/PyEqMx2BBq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2108216759023218700",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 229,
+          "like_count": 974,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 1491
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108214080649691299",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8893,
+          "following_count": 1721,
+          "like_count": 39337,
+          "listed_count": 20,
+          "media_count": 4167,
+          "tweet_count": 17816
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

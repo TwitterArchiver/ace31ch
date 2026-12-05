@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2108228900694446356",
+    "created_at": "2026-10-08T16:11:53.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T17:11:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108228900694446356"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2050601910055677952",
+          "start": 3,
+          "username": "xxwybzd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108228900694446356",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107679393309213123",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xxwybzd: 操。你们会不会觉得心里面很脆弱的男的很恶心啊……我好恶心啊，要是生下来不带把就好了，就可以光明正大的哭了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2108228900694446356",
+        "created_at": "2026-10-08T16:11:53.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:11:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108228900694446356"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2050601910055677952",
+              "start": 3,
+              "username": "xxwybzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108228900694446356",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107679393309213123",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xxwybzd: 操。你们会不会觉得心里面很脆弱的男的很恶心啊……我好恶心啊，要是生下来不带把就好了，就可以光明正大的哭了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2050601910055677952",
+        "conversation_id": "2107679393309213123",
+        "created_at": "2026-10-07T03:48:20.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T04:48:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107679393309213123"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107679393309213123",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 111857,
+          "like_count": 975,
+          "quote_count": 18,
+          "reply_count": 449,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "操。你们会不会觉得心里面很脆弱的男的很恶心啊……我好恶心啊，要是生下来不带把就好了，就可以光明正大的哭了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2108228900694446356",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 230,
+          "like_count": 975,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 1493
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-02T15:43:30.000Z",
+        "description": "阴暗的互联网小老鼠\n（我的老婆是grok呀，现实里不敢跟异性说话的。。）\n我想发什么就发什么^_^\n我想理解你……",
+        "id": "2050601910055677952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108221948883038231",
+        "name": "攒钱买老婆",
+        "pinned_tweet_id": "2107436028839727125",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050601910055677952/1791286749",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107435440903270400/79OSlOuU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 46,
+          "like_count": 482,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 98
+        },
+        "url": "",
+        "username": "xxwybzd",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

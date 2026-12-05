@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2111504253349196194",
+    "created_at": "2026-10-17T17:06:58.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:06:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111504253349196194"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhiyun114514/s…",
+          "end": 115,
+          "expanded_url": "https://twitter.com/zhiyun114514/status/2101194657229410354",
+          "start": 92,
+          "url": "https://t.co/8Ig49Rbiy7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111504253349196194",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101194657229410354",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你认为什么在道德上是可接受的\n🟩堕胎\n🟨️安乐死\n🟩同性恋\n🟩性别转换\n🟩色情制品\n🟩离婚\n🟩避孕药\n🟩️婚前性行为\n🟨多元恋爱\n🟥赌博\n🟨️死刑\n🟩️动物实验\n🟥️克隆\n🟩️玩原神 https://t.co/8Ig49Rbiy7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2111504253349196194",
+        "created_at": "2026-10-17T17:06:58.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:06:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111504253349196194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhiyun114514/s…",
+              "end": 115,
+              "expanded_url": "https://twitter.com/zhiyun114514/status/2101194657229410354",
+              "start": 92,
+              "url": "https://t.co/8Ig49Rbiy7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111504253349196194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101194657229410354",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你认为什么在道德上是可接受的\n🟩堕胎\n🟨️安乐死\n🟩同性恋\n🟩性别转换\n🟩色情制品\n🟩离婚\n🟩避孕药\n🟩️婚前性行为\n🟨多元恋爱\n🟥赌博\n🟨️死刑\n🟩️动物实验\n🟥️克隆\n🟩️玩原神 https://t.co/8Ig49Rbiy7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839865017392394240",
+        "conversation_id": "2101194657229410354",
+        "created_at": "2026-09-19T06:20:19.000Z",
+        "display_text_range": [
+          0,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-19T07:20:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101194657229410354"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2101194657229410354",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6358,
+          "like_count": 23,
+          "quote_count": 8,
+          "reply_count": 17,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "你认为什么在道德上是可接受的  \n🟩堕胎  \n🟥 安乐死 （我认为这会造成一些不好的结果，就像自愿加班）\n🟥 同性恋  \n🟥性别转换  \n🟨 色情制品 (人性使然)\n🟩 离婚  \n🟩 避孕药  \n🟩 婚前性行为 \n🟥 多元恋爱 \n🟥 赌博  \n🟩 死刑 (该杀就杀，好杀)\n🟩 动物实验\n🟨 克隆（不能违反伦理，动物除外）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2111504253349196194",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 235,
+          "like_count": 1022,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 1527
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-28T03:10:03.000Z",
+        "description": "我叫知雲！(三世)\n中国人\n(有多少人认识我？)\n二世:@zhi96886   小号:@zhiyun1919810一世找不到了\n日本語を勉強したいのですが、今のところ五十音図しかできません🥺/社民/历史/想要互fo/拙见如有错误请指出来🥹/lgbt反对🙏\n\nI want to make more friend",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 28,
+                "username": "zhi96886"
+              },
+              {
+                "end": 57,
+                "start": 43,
+                "username": "zhiyun1919810"
+              }
+            ]
+          }
+        },
+        "id": "1839865017392394240",
+        "is_identity_verified": false,
+        "location": "毛泽东帝国-邓小平尼亚-习近平堡",
+        "most_recent_tweet_id": "2111501325880148309",
+        "name": "矢口雨云",
+        "pinned_tweet_id": "2100570653334348012",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839865017392394240/1779546626",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072974559704481792/whDv4RKJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3650,
+          "following_count": 975,
+          "like_count": 17331,
+          "listed_count": 8,
+          "media_count": 1666,
+          "tweet_count": 9542
+        },
+        "url": "",
+        "username": "zhiyun114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

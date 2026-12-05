@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2114366556931342749",
+    "created_at": "2026-10-25T14:40:44.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T15:40:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114366556931342749"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/terrywang/stat…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/terrywang/status/2114183544474124579",
+          "start": 4,
+          "url": "https://t.co/nN8wWUDSCj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114366556931342749",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114183544474124579",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "习饺子 https://t.co/nN8wWUDSCj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2114183531337506816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcWuGdaYAA7Nkm.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2114366556931342749",
+        "created_at": "2026-10-25T14:40:44.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:40:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114366556931342749"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/terrywang/stat…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/terrywang/status/2114183544474124579",
+              "start": 4,
+              "url": "https://t.co/nN8wWUDSCj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114366556931342749",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114183544474124579",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "习饺子 https://t.co/nN8wWUDSCj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114183531337506816"
+          ]
+        },
+        "author_id": "7678182",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114183544474124579",
+        "created_at": "2026-10-25T02:33:31.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:33:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114183544474124579"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tbwWphrQRH",
+              "end": 50,
+              "expanded_url": "https://x.com/terrywang/status/2114183544474124579/photo/1",
+              "media_key": "3_2114183531337506816",
+              "start": 27,
+              "url": "https://t.co/tbwWphrQRH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114183544474124579",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114183531337506816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 91582,
+          "like_count": 598,
+          "quote_count": 12,
+          "reply_count": 46,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "Dumpling Xi.\n\nA bold move. https://t.co/tbwWphrQRH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2114366556931342749",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 347,
+          "following_count": 233,
+          "like_count": 1043,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 1545
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-07-24T08:24:53.000Z",
+        "description": "TR;UP — Truth-seeking, curious, continuous learning. Stay healthy, keep skin in the game, long and prosper. | KISS | Freedom | Opinions are personal",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "terry.im",
+                "end": 23,
+                "expanded_url": "https://terry.im",
+                "start": 0,
+                "url": "https://t.co/ZqTzhlqr2X"
+              }
+            ]
+          }
+        },
+        "id": "7678182",
+        "is_identity_verified": false,
+        "location": "Sydney, Australia",
+        "most_recent_tweet_id": "2114303144079556823",
+        "name": "terrific",
+        "pinned_tweet_id": "1857249825953108477",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/7678182/1788514445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854420836092084224/AyRT4uID_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7163,
+          "following_count": 764,
+          "like_count": 10737,
+          "listed_count": 185,
+          "media_count": 2741,
+          "tweet_count": 31857
+        },
+        "url": "https://t.co/ZqTzhlqr2X",
+        "username": "terrywang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

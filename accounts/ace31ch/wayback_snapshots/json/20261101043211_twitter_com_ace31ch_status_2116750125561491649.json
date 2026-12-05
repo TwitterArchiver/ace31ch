@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2116750125561491649",
+    "created_at": "2026-11-01T04:32:11.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T05:32:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116750125561491649"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 95,
+          "start": 92,
+          "tag": "4i"
+        },
+        {
+          "end": 101,
+          "start": 96,
+          "tag": "iiii"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1966605886299717632",
+          "start": 3,
+          "username": "mini77701891558"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116750125561491649",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116530084022755455",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mini77701891558: 今天打游戏忘记灌肠了，被姐姐边虐腹边凿wwww被打到漏尿了还翻白眼射精，明明知道求饶没用还是在狗叫，姐姐一直骂我骚狗，可是我好喜欢姐姐呀…… #4i #iiii"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2116750125561491649",
+        "created_at": "2026-11-01T04:32:11.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T05:32:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116750125561491649"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 95,
+              "start": 92,
+              "tag": "4i"
+            },
+            {
+              "end": 101,
+              "start": 96,
+              "tag": "iiii"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1966605886299717632",
+              "start": 3,
+              "username": "mini77701891558"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116750125561491649",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116530084022755455",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mini77701891558: 今天打游戏忘记灌肠了，被姐姐边虐腹边凿wwww被打到漏尿了还翻白眼射精，明明知道求饶没用还是在狗叫，姐姐一直骂我骚狗，可是我好喜欢姐姐呀…… #4i #iiii"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1966605886299717632",
+        "conversation_id": "2116530084022755455",
+        "created_at": "2026-10-31T13:57:49.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:57:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116530084022755455"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 74,
+              "start": 71,
+              "tag": "4i"
+            },
+            {
+              "end": 80,
+              "start": 75,
+              "tag": "iiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116530084022755455",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 39413,
+          "like_count": 331,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "今天打游戏忘记灌肠了，被姐姐边虐腹边凿wwww被打到漏尿了还翻白眼射精，明明知道求饶没用还是在狗叫，姐姐一直骂我骚狗，可是我好喜欢姐姐呀…… #4i #iiii"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2116750125561491649",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 349,
+          "following_count": 235,
+          "like_count": 1068,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 1556
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-12T20:52:44.000Z",
+        "description": "什么都发 可以找我聊天但是不要骂我呀\n一般会记录一些和姐姐的日常以及碎碎念\n被姐姐疼爱的话会失禁……性欲超强",
+        "id": "1966605886299717632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116702328766026173",
+        "name": "Maledog.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966605886299717632/1793454462",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116527487500857345/hfWcd9yk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 1,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "mini77701891558",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

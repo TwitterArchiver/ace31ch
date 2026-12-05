@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2117599155988410509",
+    "created_at": "2026-11-04T11:10:36.000Z",
+    "display_text_range": [
+      15,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T12:10:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117937553475285320"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1916817753635426304",
+          "start": 0,
+          "username": "Goldwater8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117937553475285320",
+    "in_reply_to_user_id": "1916817753635426304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117599155988410509",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Goldwater8964 没人觉得alevel很狗屎吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2117599155988410509",
+        "created_at": "2026-11-04T11:10:36.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:10:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117937553475285320"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1916817753635426304",
+              "start": 0,
+              "username": "Goldwater8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117937553475285320",
+        "in_reply_to_user_id": "1916817753635426304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117599155988410509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Goldwater8964 没人觉得alevel很狗屎吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1916817753635426304",
+        "conversation_id": "2117599155988410509",
+        "created_at": "2026-11-03T12:45:56.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:45:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117599155988410509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 167,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2117477054375706764",
+              "start": 144,
+              "url": "https://t.co/55vyPCZzG9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117599155988410509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "以后我要是有孩子，从小读个澳洲公立就行，我带他多运动多旅游，走遍英国和南非香港澳洲加拿大新西兰的自治领大好河山，平时打打游戏，什么战争雷霆钢铁雄心使命召唤，高中让他去新西兰读个alevel呗，也肃静也便宜还按本地学费，手把手带他把驾照考了，锻炼锻炼，尽量辅导他，他要是什么经济会计商学我就是免费tutor了，想学物化生我也有老朋友，平时给他定几套西装，送两块好表，整台老日本车自己玩玩，考好了就行而去英国上学，想读剑桥牛津LSE UCL KCL我都供，不行就UNSW来和我当校友来，要不就奥克兰奥塔哥，实在不行退学给他盘个便利店，自己运营着，实在想去什么法国美国我也不骂他，也不供他，学个什么没用专业我也随他去，想学性别研究哲学我都不骂他，开智了就知道回来道歉读个正经专业了，主打一个快乐"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 12459,
+          "like_count": 118,
+          "quote_count": 4,
+          "reply_count": 23,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117477054375706764",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "以后我要是有孩子，从小读个澳洲公立就行，我带他多运动多旅游，走遍英国和南非香港澳洲加拿大新西兰的自治领大好河山，平时打打游戏，什么战争雷霆钢铁雄心使命召唤，高中让他去新西兰读个alevel呗，也肃静也便宜还按本地学费，手把手带他把驾照考了，锻炼锻炼，尽量辅导他，他要是什么经济会计商学我 https://t.co/55vyPCZzG9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2117937553475285320",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 235,
+          "like_count": 1073,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 1566
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-28T11:32:29.000Z",
+        "description": "成和败努力尝试\n人若有志应该不怕迟\n谁人在我未为意\n成就靠真本事\n做个真的汉子\n承担起苦痛跟失意",
+        "id": "1916817753635426304",
+        "is_identity_verified": true,
+        "location": "Auckland🇳🇿/Sydeny🇦🇺",
+        "most_recent_tweet_id": "2117911068945330266",
+        "name": "Friedrich🇳🇿🇦🇺",
+        "pinned_tweet_id": "2104186090844475548",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1916817753635426304/1787310277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065133243230265344/6BqOTcEn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2112,
+          "following_count": 1117,
+          "like_count": 10842,
+          "listed_count": 6,
+          "media_count": 577,
+          "tweet_count": 2170
+        },
+        "url": "",
+        "username": "Goldwater8964",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

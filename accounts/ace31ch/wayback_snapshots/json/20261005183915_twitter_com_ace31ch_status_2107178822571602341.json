@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2107178822571602341",
+    "created_at": "2026-10-05T18:39:15.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T19:39:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107178822571602341"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 5,
+          "start": 0,
+          "tag": "审美积累"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/XiaoFei95535/s…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/XiaoFei95535/status/2106816257400193383",
+          "start": 6,
+          "url": "https://t.co/jxgGFk13bN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107178822571602341",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106816257400193383",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "＃审美积累 https://t.co/jxgGFk13bN"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14766,
+        "height": 1280,
+        "media_key": "13_2106816199476834304",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106816199476834304/img/z2ectHcPhXsJ4qTu.jpg",
+        "public_metrics": {
+          "view_count": 123809
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106816199476834304/vid/avc1/320x568/vA6UtKmZO3iOThFb.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106816199476834304/vid/avc1/480x852/PlpGuxvpX1KF-PrH.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106816199476834304/vid/avc1/720x1280/TdY_zOvC5lkIx0BH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106816199476834304/pl/vJEj-md1fTbIYYE0.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2107178822571602341",
+        "created_at": "2026-10-05T18:39:15.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T19:39:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107178822571602341"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "审美积累"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/XiaoFei95535/s…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/XiaoFei95535/status/2106816257400193383",
+              "start": 6,
+              "url": "https://t.co/jxgGFk13bN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107178822571602341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106816257400193383",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "＃审美积累 https://t.co/jxgGFk13bN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106816199476834304"
+          ]
+        },
+        "author_id": "1956896301695537153",
+        "conversation_id": "2106816257400193383",
+        "created_at": "2026-10-04T18:38:33.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T19:38:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106816257400193383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8oD3xQaHvi",
+              "end": 31,
+              "expanded_url": "https://x.com/XiaoFei95535/status/2106816257400193383/video/1",
+              "media_key": "13_2106816199476834304",
+              "start": 8,
+              "url": "https://t.co/8oD3xQaHvi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106816257400193383",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106816199476834304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 264,
+          "impression_count": 224680,
+          "like_count": 1010,
+          "quote_count": 4,
+          "reply_count": 112,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "本人 找个杯子 https://t.co/8oD3xQaHvi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2107178822571602341",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 231,
+          "like_count": 969,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 1486
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-17T01:50:23.000Z",
+        "description": "",
+        "id": "1956896301695537153",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107173969128464455",
+        "name": "杰",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062487140253253632/5D8gT8Xu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 0,
+          "like_count": 24,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "XiaoFei95535",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

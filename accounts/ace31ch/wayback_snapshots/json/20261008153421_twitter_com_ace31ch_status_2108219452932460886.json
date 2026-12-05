@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2108219452932460886",
+    "created_at": "2026-10-08T15:34:21.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:34:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108219452932460886"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/99905230523aol…",
+          "end": 160,
+          "expanded_url": "https://twitter.com/99905230523aol/status/2108120998583386281",
+          "start": 137,
+          "url": "https://t.co/fG4PEpyqFa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108219452932460886",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108120998583386281",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "如何成为药圈传奇人物？\n1.刷到广州禁毒\n2.学完精神病学，精神症状学，精神药理学，知道精神科常用药物\n3.和毒虫交朋友\n4.学完高中生物内容和高中化学内容\n5.去打生物竞赛和化学竞赛\n6.报考临床医学\n7.选科选精神病学\n8.本硕博然后成功就业在医院里被病人打4️⃣（） https://t.co/fG4PEpyqFa"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2108219452932460886",
+        "created_at": "2026-10-08T15:34:21.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:34:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108219452932460886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/99905230523aol…",
+              "end": 160,
+              "expanded_url": "https://twitter.com/99905230523aol/status/2108120998583386281",
+              "start": 137,
+              "url": "https://t.co/fG4PEpyqFa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108219452932460886",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108120998583386281",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如何成为药圈传奇人物？\n1.刷到广州禁毒\n2.学完精神病学，精神症状学，精神药理学，知道精神科常用药物\n3.和毒虫交朋友\n4.学完高中生物内容和高中化学内容\n5.去打生物竞赛和化学竞赛\n6.报考临床医学\n7.选科选精神病学\n8.本硕博然后成功就业在医院里被病人打4️⃣（） https://t.co/fG4PEpyqFa"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1629877998148042757",
+        "conversation_id": "2108120998583386281",
+        "created_at": "2026-10-08T09:03:07.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:03:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108120998583386281"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108120998583386281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "如何成为药圈传奇人物？\n1.先在百科看完od常用药物，知道金刚烷胺，解离剂，加巴喷丁类，抗胆碱类，谵妄剂，迷幻剂\n2.学完精神病学，精神症状学，知道精神科常用药物，再学stalsh精神药理学。建议b站看董原初\n3.干完这些就可以碰策划药rc化工原料，常找常查，去看raddit drug栏，会用搜索引擎找报告\n在最后进阶学会生物化学与药理学基础，b站上都有课\n那么恭喜你可以开开心心的卖策划药然后od直到死亡了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 1992,
+          "like_count": 62,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "如何成为药圈传奇人物？\n1.先在百科看完od常用药物，知道金刚烷胺，解离剂，加巴喷丁类，抗胆碱类，谵妄剂，迷幻剂\n2.学完精神病学，精神症状学，知道精神科常用药物，再学stalsh精神药理学。建议b站看董原初\n3.干完这些就可以碰策划药rc化工原料，常找常查，去看raddit drug栏，会用搜索引擎找报告"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2108219452932460886",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 229,
+          "like_count": 975,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 1492
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-26T16:16:23.000Z",
+        "description": "想称呼我就叫我安那其，双性恋，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人/正在期盼大麻与致幻剂合法化",
+        "id": "1629877998148042757",
+        "is_identity_verified": false,
+        "location": "虚无加速",
+        "most_recent_tweet_id": "2108204496396705998",
+        "name": "无政府主义联盟",
+        "pinned_tweet_id": "2107838881475465240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1629877998148042757/1790917014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107339842220875776/Vud6uzNW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 610,
+          "following_count": 130,
+          "like_count": 89,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 614
+        },
+        "url": "",
+        "username": "99905230523aol",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

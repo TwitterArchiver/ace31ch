@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108153480217284608"
+      ]
+    },
+    "author_id": "1810570297437020160",
+    "conversation_id": "2108153499825692951",
+    "created_at": "2026-10-08T11:12:16.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T12:12:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108153499825692951"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dL7G9f45HC",
+          "end": 23,
+          "expanded_url": "https://x.com/ace31ch/status/2108153499825692951/photo/1",
+          "media_key": "3_2108153480217284608",
+          "start": 0,
+          "url": "https://t.co/dL7G9f45HC"
+        },
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2107689876477145282",
+          "start": 24,
+          "url": "https://t.co/wQhd6J8IP1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108153499825692951",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2108153480217284608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107689876477145282",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/dL7G9f45HC https://t.co/wQhd6J8IP1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_2108153480217284608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGqa7ha0AA31jR.jpg",
+        "width": 800
+      },
+      {
+        "duration_ms": 68768,
+        "height": 1080,
+        "media_key": "13_2107654885013700609",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107654885013700609/img/3kKLU8cXy7IQX48C.jpg",
+        "public_metrics": {
+          "view_count": 174681
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107654885013700609/pl/c5UzLigVtFTMsHcH.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107654885013700609/vid/avc1/480x270/1JG39StQQLBcSZP6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107654885013700609/vid/avc1/640x360/JpeyQsS-MK5QmHMP.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107654885013700609/vid/avc1/1280x720/8ga9d6BgPDcWCbwR.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107654885013700609/vid/avc1/1920x1080/yKHi1y4ZsHpM3Ebg.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108153480217284608"
+          ]
+        },
+        "author_id": "1810570297437020160",
+        "conversation_id": "2108153499825692951",
+        "created_at": "2026-10-08T11:12:16.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:12:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108153499825692951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dL7G9f45HC",
+              "end": 23,
+              "expanded_url": "https://x.com/ace31ch/status/2108153499825692951/photo/1",
+              "media_key": "3_2108153480217284608",
+              "start": 0,
+              "url": "https://t.co/dL7G9f45HC"
+            },
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2107689876477145282",
+              "start": 24,
+              "url": "https://t.co/wQhd6J8IP1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108153499825692951",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2108153480217284608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107689876477145282",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/dL7G9f45HC https://t.co/wQhd6J8IP1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107654885013700609"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107689876477145282",
+        "created_at": "2026-10-07T04:30:00.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T05:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107689876477145282"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BfxZT3DK4X",
+              "end": 49,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2107689876477145282/video/1",
+              "media_key": "13_2107654885013700609",
+              "start": 26,
+              "url": "https://t.co/BfxZT3DK4X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107689876477145282",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107654885013700609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "俄罗斯西伯利亚疑现肺鼠疫死亡病例，世卫组织密切监测\n\n世界卫生组织10月6日表示，俄罗斯伊尔库茨克州一名在研究危险病原体实验室工作的女性死亡，当局正调查死因是否为肺鼠疫。肺鼠疫传染性极强，可经飞沫人传人，若不及时治疗可在发病后24小时内致命。目前所有密切接触者均已被追踪监测，尚无人出现症状。世卫组织将当前风险评估为伊尔库茨克州中低水平、俄罗斯整体低水平，将持续关注事态发展。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 269,
+          "impression_count": 898182,
+          "like_count": 1240,
+          "quote_count": 6,
+          "reply_count": 70,
+          "retweet_count": 96
+        },
+        "reply_settings": "everyone",
+        "text": "俄罗斯西伯利亚疑现肺鼠疫死亡病例，世卫组织密切监测 https://t.co/BfxZT3DK4X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2108153499825692951",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 229,
+          "like_count": 974,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 1490
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2108150423991283949",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2092920054601990188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2269658,
+          "following_count": 1083,
+          "like_count": 10580,
+          "listed_count": 8921,
+          "media_count": 54817,
+          "tweet_count": 62180
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

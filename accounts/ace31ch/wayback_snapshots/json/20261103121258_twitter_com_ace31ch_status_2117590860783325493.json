@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1810570297437020160",
+    "conversation_id": "2117590860783325493",
+    "created_at": "2026-11-03T12:12:58.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T13:12:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117590860783325493"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 68,
+          "start": 65,
+          "tag": "四爱"
+        },
+        {
+          "end": 72,
+          "start": 69,
+          "tag": "4i"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1802677571877801984",
+          "start": 3,
+          "username": "CCNing777"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117590860783325493",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117272209198579728",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CCNing777: 最遗憾的就是用假姬霸捅男人的屁股，当他们屁股一缩一缩的时候，我体会不到任何快感，因为那是一根假几。\n#四爱 #4i"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1810570297437020160",
+        "conversation_id": "2117590860783325493",
+        "created_at": "2026-11-03T12:12:58.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117590860783325493"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "四爱"
+            },
+            {
+              "end": 72,
+              "start": 69,
+              "tag": "4i"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1802677571877801984",
+              "start": 3,
+              "username": "CCNing777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117590860783325493",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117272209198579728",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CCNing777: 最遗憾的就是用假姬霸捅男人的屁股，当他们屁股一缩一缩的时候，我体会不到任何快感，因为那是一根假几。\n#四爱 #4i"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1802677571877801984",
+        "conversation_id": "2117272209198579728",
+        "created_at": "2026-11-02T15:06:46.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:06:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117272209198579728"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 53,
+              "start": 50,
+              "tag": "四爱"
+            },
+            {
+              "end": 57,
+              "start": 54,
+              "tag": "4i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117272209198579728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 20648,
+          "like_count": 318,
+          "quote_count": 1,
+          "reply_count": 25,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "最遗憾的就是用假姬霸捅男人的屁股，当他们屁股一缩一缩的时候，我体会不到任何快感，因为那是一根假几。\n#四爱 #4i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T07:03:02.000Z",
+        "description": "- ✰*🔮✩👾✰*💜✩-\n生活在互聯網！我是低齡唐逼大傻福，十分抱歉！\nintp-t/🇨🇳建制左/社會自由主義/民主社會主義\n黑色長條生物：@rin917_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 70,
+                "username": "rin917_8964"
+              }
+            ]
+          }
+        },
+        "id": "1810570297437020160",
+        "is_identity_verified": false,
+        "location": "精神衛生中心",
+        "most_recent_tweet_id": "2117590860783325493",
+        "name": "spring风＃星宿四/三周目版",
+        "pinned_tweet_id": "2053483960211214638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810570297437020160/1775236698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024747915840016390/eLTLiD4Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 235,
+          "like_count": 1071,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 1562
+        },
+        "url": "",
+        "username": "ace31ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-17T12:20:10.000Z",
+        "description": "🍰4i女攻  \n祝自己梦想成真   美丽男娘可互关\n痴迷可爱二次元地雷系男娘  大奶妈咪  母系男♂\n1i和4i都🉑 能伺候好我的就是好男人\n老婆：@xiaojiubuchiyu    :)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 74,
+                "username": "xiaojiubuchiyu"
+              }
+            ]
+          }
+        },
+        "id": "1802677571877801984",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2117579161661227342",
+        "name": "冰冰气泡水🫧",
+        "pinned_tweet_id": "1995048545020444882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802677571877801984/1774535083",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048335511530754049/zObrd8NH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4553,
+          "following_count": 145,
+          "like_count": 2851,
+          "listed_count": 4,
+          "media_count": 29,
+          "tweet_count": 1307
+        },
+        "url": "",
+        "username": "CCNing777",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
